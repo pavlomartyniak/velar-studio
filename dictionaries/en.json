@@ -1,0 +1,446 @@
+{
+  "nav": {
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "faq": "FAQ",
+    "contacts": "Contacts",
+    "team": "Our Team",
+    "cta": "Get a quote"
+  },
+
+  "footer": {
+    "tagline": "We build high-converting digital products that grow businesses.",
+    "startProject": "Start a project",
+    "navigation": "Navigation",
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "servicesTitle": "Services",
+    "landingPages": "Landing Pages",
+    "webApps": "Web Apps",
+    "saas": "SaaS",
+    "ecommerce": "E-commerce",
+    "responseTime": "Response time: ~24h",
+    "location": "Remote / EU",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+
+  "home": {
+    "hero": {
+      "headline": "We design websites that make you money.",
+      "subheadline": "Not just look good.",
+      "subtitle": "High-converting websites, SaaS platforms and e-commerce experiences for ambitious brands.",
+      "ctaPrimary": "Get a quote",
+      "ctaSecondary": "View projects",
+      "trust": "Trusted by startups and growing businesses"
+    },
+    "featuredWork": {
+      "title": "Featured Work",
+      "featuredProject": {
+        "label": "Featured Project",
+        "title": "Fintech SaaS Platform Redesign",
+        "description": "We redesigned the entire product experience to increase conversions, simplify user flows, and improve retention.",
+        "kpi1": { "value": "+43%", "label": "Conversion Rate" },
+        "kpi2": { "value": "+120%", "label": "Engagement" },
+        "kpi3": { "value": "-28%", "label": "Bounce Rate" },
+        "cta": "View case study"
+      },
+      "ecommerceTitle": "E-commerce Brand",
+      "ecommerceDesc": "Optimized checkout flow and UX for higher conversions.",
+      "ecommerceKpi": "+32% conversion",
+      "saasTitle": "SaaS Dashboard",
+      "saasDesc": "Redesigned dashboard for clarity and engagement.",
+      "saasKpi": "+78% retention",
+      "viewProject": "View project"
+    },
+    "process": {
+      "title": "Our Process",
+      "note": "You're always in control — we keep you involved at every step.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Discovery",
+          "text": "We dive deep into your business, audience and goals before making any decisions."
+        },
+        {
+          "number": "02",
+          "title": "Strategy",
+          "text": "We define structure, user flow and conversion logic before design starts."
+        },
+        {
+          "number": "03",
+          "title": "Design",
+          "text": "We create high-end UI focused on clarity, trust and conversions."
+        },
+        {
+          "number": "04",
+          "title": "Development",
+          "text": "We build fast, scalable and production-ready websites with clean code."
+        }
+      ]
+    },
+    "socialProof": {
+      "testimonialsHeading": "What our clients say",
+      "featuredQuote": "Velar redesigned our platform from the ground up — traffic-to-lead conversion went up 43% in 6 weeks. They think like product owners, not just designers.",
+      "featuredAuthor": "Product Lead at a B2B SaaS",
+      "featuredKpi1Value": "+67%",
+      "featuredKpi1Label": "conversion rate",
+      "featuredKpi2": "Launch in 3 weeks",
+      "testimonials": [
+        {
+          "quote": "Fast, structured and extremely professional process.",
+          "author": "Product Lead",
+          "company": "SaaS startup"
+        },
+        {
+          "quote": "They understood our product better than our internal team.",
+          "author": "Founder",
+          "company": "Fintech startup"
+        },
+        {
+          "quote": "The redesign directly improved our revenue metrics.",
+          "author": "Head of Growth",
+          "company": "E-commerce brand"
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Let's build something that actually converts.",
+      "subtitle": "We design and develop high-performance websites, SaaS platforms and e-commerce systems that turn traffic into revenue.",
+      "ctaPrimary": "Get a quote",
+      "ctaSecondary": "View portfolio",
+      "trust": "No templates. No shortcuts. Only custom-built solutions."
+    }
+  },
+
+  "contacts": {
+    "hero": {
+      "headline": "Let's talk about your project.",
+      "subtitle": "Tell us what you're building — we'll guide you through the next steps.",
+      "trust1": "We usually reply within 24 hours",
+      "trust2": "No pressure — just a conversation",
+      "trust3": "You'll talk directly to our team"
+    },
+    "form": {
+      "title": "Tell us about your project",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "Email",
+      "projectTypePlaceholder": "Project type",
+      "budgetPlaceholder": "Budget range",
+      "messagePlaceholder": "Tell us about your project...",
+      "submit": "Send message",
+      "submitting": "Sending...",
+      "success": "Thanks! We'll get back to you within 24 hours.",
+      "projectTypes": {
+        "saas": "SaaS",
+        "ecommerce": "E-commerce",
+        "landingPage": "Landing Page",
+        "webApp": "Web App"
+      },
+      "budgets": {
+        "tier1": "$1k – $5k",
+        "tier2": "$5k – $15k",
+        "tier3": "$15k – $50k",
+        "tier4": "$50k+"
+      }
+    },
+    "info": {
+      "title": "What happens next?",
+      "steps": [
+        "We review your request",
+        "We reply within 24 hours",
+        "We schedule a short call",
+        "We define the solution together"
+      ],
+      "note": "No spam. No pressure. Just a clear conversation about your product."
+    }
+  },
+
+  "faq": {
+    "hero": {
+      "title": "Frequently asked questions",
+      "subtitle": "Everything you need to know before starting a project with us.",
+      "contactUs": "Contact us"
+    },
+    "list": {
+      "stillHaveQuestions": "Still have questions?",
+      "contactUsLink": "Contact us →"
+    },
+    "items": [
+      {
+        "id": "timeline",
+        "question": "How long does a project take?",
+        "answer": "Most projects take between 3 to 6 weeks depending on scope, complexity and feedback speed."
+      },
+      {
+        "id": "pricing",
+        "question": "What does it cost?",
+        "answer": "Pricing depends on the project type and requirements. We focus on ROI and business impact rather than just deliverables."
+      },
+      {
+        "id": "startups",
+        "question": "Do you work with startups?",
+        "answer": "Yes. We work with both early-stage startups and established companies focused on growth."
+      },
+      {
+        "id": "support",
+        "question": "Do you provide ongoing support?",
+        "answer": "Yes. We offer post-launch support, optimization and performance improvements."
+      },
+      {
+        "id": "redesign",
+        "question": "Can you redesign an existing product?",
+        "answer": "Absolutely. We specialize in redesigning products to improve conversion, UX and scalability."
+      }
+    ],
+    "cta": {
+      "headline": "Still not sure?",
+      "subtitle": "We're happy to answer any questions before you commit to anything.",
+      "ctaPrimary": "Contact us",
+      "ctaSecondary": "View our work"
+    }
+  },
+
+  "services": {
+    "hero": {
+      "headline": "We design and build digital products that convert.",
+      "subtitle": "From landing pages to SaaS platforms — focused on performance, UX and revenue impact.",
+      "ctaPrimary": "Get a quote",
+      "ctaSecondary": "View work"
+    },
+    "grid": {
+      "services": [
+        {
+          "title": "Landing Pages",
+          "description": "High-converting landing pages designed to turn traffic into leads and sales.",
+          "value": "Focused on conversion & performance"
+        },
+        {
+          "title": "SaaS Platforms",
+          "description": "Scalable SaaS products with clean UX, strong architecture and product logic.",
+          "value": "Built for scalability & retention"
+        },
+        {
+          "title": "E-commerce",
+          "description": "Conversion-driven online stores optimized for revenue growth and UX.",
+          "value": "Optimized for revenue growth"
+        },
+        {
+          "title": "Web Applications",
+          "description": "Complex web apps with high performance, maintainability and UX clarity.",
+          "value": "Engineered for scale & speed"
+        }
+      ]
+    },
+    "process": {
+      "title": "Our Process",
+      "subtitle": "A structured workflow designed to remove uncertainty and ensure predictable results.",
+      "steps": [
+        { "number": "01", "title": "Discover", "description": "Analyze product, market and goals." },
+        { "number": "02", "title": "Design", "description": "Create conversion-focused UX/UI." },
+        { "number": "03", "title": "Build", "description": "Develop scalable web applications." },
+        { "number": "04", "title": "Optimize", "description": "Improve performance and conversions after launch." }
+      ]
+    },
+    "proof": {
+      "kpiTitle": "Real results from real products",
+      "kpiSubtitle": "We focus on measurable impact, not just design aesthetics.",
+      "kpis": [
+        { "value": "+43%", "label": "Conversion rate" },
+        { "value": "+120%", "label": "Engagement" },
+        { "value": "-28%", "label": "Bounce rate" }
+      ],
+      "featuredLabel": "FEATURED RESULT",
+      "featuredTitle": "Fintech SaaS Platform",
+      "featuredDesc": "Redesigned UX increased conversions by +43% in 6 weeks.",
+      "results": [
+        {
+          "title": "Fintech SaaS Platform",
+          "description": "Redesigned UX increased conversions by +43% in 6 weeks."
+        },
+        {
+          "title": "E-commerce Platform",
+          "description": "+32% revenue per visitor after optimization of checkout flow."
+        },
+        {
+          "title": "SaaS Dashboard",
+          "description": "+120% user engagement through improved UX architecture."
+        }
+      ]
+    },
+    "positioning": {
+      "headline": "We don't design websites. We build growth systems.",
+      "subtitle": "Every project is focused on measurable business outcomes — not just visuals.",
+      "pillars": [
+        {
+          "title": "Conversion-first thinking",
+          "description": "Every decision is made to improve measurable business outcomes."
+        },
+        {
+          "title": "Product mindset",
+          "description": "We think like product teams, not just designers or developers."
+        },
+        {
+          "title": "Performance focus",
+          "description": "Speed, UX and scalability are built into every layer."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Let's build something that actually performs.",
+      "subtitle": "Tell us about your project and we'll help you turn it into a high-converting product.",
+      "ctaPrimary": "Get a quote",
+      "ctaSecondary": "Start a project"
+    }
+  },
+
+  "portfolio": {
+    "hero": {
+      "title": "Selected Work",
+      "subtitle": "Curated projects focused on conversion, UX and performance.",
+      "filters": ["All", "SaaS", "E-commerce", "Landing Pages", "Web Apps"]
+    },
+    "featuredCase": {
+      "label": "Featured Project",
+      "title": "Fintech SaaS Platform Redesign",
+      "description": "We redesigned the entire product experience to increase conversions, simplify user flows, and improve retention.",
+      "kpi1": { "value": "+43%", "label": "Conversion Rate" },
+      "kpi2": { "value": "+120%", "label": "Engagement" },
+      "kpi3": { "value": "-28%", "label": "Bounce Rate" },
+      "cta": "View case study"
+    },
+    "grid": {
+      "cases": [
+        {
+          "title": "Fintech SaaS Dashboard",
+          "category": "SaaS / Fintech",
+          "kpi": "+32% conversion rate"
+        },
+        {
+          "title": "E-commerce Platform",
+          "category": "E-commerce",
+          "kpi": "+54% revenue growth"
+        },
+        {
+          "title": "Crypto Trading App",
+          "category": "Fintech / Web App",
+          "kpi": "+41% engagement"
+        },
+        {
+          "title": "Marketing Landing System",
+          "category": "Landing Pages",
+          "kpi": "+67% lead generation"
+        },
+        {
+          "title": "SaaS Analytics Platform",
+          "category": "SaaS",
+          "kpi": "+28% retention"
+        },
+        {
+          "title": "Booking Web App",
+          "category": "Web Apps",
+          "kpi": "+36% bookings"
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Let's build something that actually performs.",
+      "subtitle": "We design websites and products that turn attention into revenue, not just visuals.",
+      "ctaPrimary": "Get a quote",
+      "ctaSecondary": "Start a project"
+    }
+  },
+
+  "team": {
+    "hero": {
+      "headline": "We are Velar Studio",
+      "subtitle": "A small team of designers & developers building high-converting digital products.",
+      "remoteFirst": "Remote-first team",
+      "experience": "5+ years experience",
+      "shipped": "50+ shipped products"
+    },
+    "grid": {
+      "title": "The team behind Velar Studio",
+      "subtitle": "Designers and engineers focused on building high-performing digital products.",
+      "members": [
+        {
+          "name": "Alex Koval",
+          "role": "Frontend Engineer",
+          "philosophy": "Clean interfaces that scale with product growth."
+        },
+        {
+          "name": "Maria Shevchuk",
+          "role": "UI/UX Designer",
+          "philosophy": "Design is not decoration — it's conversion logic."
+        },
+        {
+          "name": "Dmytro Bondar",
+          "role": "Full-stack Developer",
+          "philosophy": "Performance-first architecture for real products."
+        },
+        {
+          "name": "Iryna Melnyk",
+          "role": "Product Designer",
+          "philosophy": "Every pixel should justify its existence."
+        },
+        {
+          "name": "Andrii Hrytsenko",
+          "role": "Backend Engineer",
+          "philosophy": "Systems that don't break under real load."
+        },
+        {
+          "name": "Olha Kurylo",
+          "role": "Motion Designer",
+          "philosophy": "Motion should guide attention, not distract it."
+        }
+      ]
+    },
+    "culture": {
+      "title": "How we think and build",
+      "subtitle": "Our principles define how we design, engineer and ship digital products.",
+      "principles": [
+        {
+          "title": "Product-first thinking",
+          "desc": "We don't start with visuals. We start with outcomes, flows and user behavior."
+        },
+        {
+          "title": "Simplicity wins",
+          "desc": "If something needs explanation, it's already too complex."
+        },
+        {
+          "title": "Performance is design",
+          "desc": "Speed, responsiveness and UX clarity are part of the design system."
+        },
+        {
+          "title": "Business-driven design",
+          "desc": "Every decision must connect to conversion, retention or revenue."
+        },
+        {
+          "title": "No unnecessary complexity",
+          "desc": "We remove everything that doesn't contribute to product value."
+        }
+      ],
+      "quotes": [
+        { "text": "Good design is invisible, but measurable." },
+        { "text": "If it doesn't convert, it's not done." }
+      ]
+    },
+    "cta": {
+      "headline": "Let's build something great together.",
+      "subtitle": "We're a small team of designers and engineers ready to turn your idea into a high-performing digital product.",
+      "trust": "Usually respond within 24h · No outsourcing · Direct communication with the team",
+      "ctaPrimary": "Start a project",
+      "ctaSecondary": "Contact us"
+    }
+  },
+
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The page you're looking for doesn't exist or has been moved.",
+    "cta": "Go home"
+  }
+}
